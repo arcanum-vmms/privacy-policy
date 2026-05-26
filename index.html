@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad — Arcanum VMMS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Source+Sans+3:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f0e17;
+      --surface: #1a1828;
+      --border: #2e2b45;
+      --gold: #c9a84c;
+      --gold-light: #e8c97a;
+      --text: #e8e6f0;
+      --muted: #8e8aad;
+      --accent: #7c5cbf;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Source Sans 3', sans-serif;
+      font-weight: 300;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    /* Background pattern */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(124,92,191,0.15) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 30% at 90% 80%, rgba(201,168,76,0.08) 0%, transparent 50%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 60px 32px 80px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      margin-bottom: 56px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .logo-mark span {
+      font-family: 'Playfair Display', serif;
+      font-size: 13px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .logo-mark::before,
+    .logo-mark::after {
+      content: '';
+      display: block;
+      width: 32px;
+      height: 1px;
+      background: var(--gold);
+      opacity: 0.5;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(28px, 5vw, 40px);
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+
+    /* Sections */
+    .section {
+      margin-bottom: 40px;
+      padding: 32px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .section::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 3px; height: 100%;
+      background: linear-gradient(to bottom, var(--gold), var(--accent));
+      border-radius: 3px 0 0 3px;
+    }
+
+    .section-number {
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+      font-weight: 500;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 16px;
+    }
+
+    p {
+      color: #b8b5cc;
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 12px 0;
+    }
+
+    ul li {
+      color: #b8b5cc;
+      font-size: 15px;
+      padding: 6px 0 6px 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-size: 12px;
+    }
+
+    /* Contact box */
+    .contact-box {
+      background: rgba(201,168,76,0.06);
+      border: 1px solid rgba(201,168,76,0.2);
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin-top: 16px;
+    }
+
+    .contact-box p {
+      margin-bottom: 6px;
+      font-size: 14px;
+    }
+
+    .contact-box strong {
+      color: var(--gold-light);
+      font-weight: 500;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding-top: 40px;
+      border-top: 1px solid var(--border);
+      margin-top: 16px;
+    }
+
+    footer p {
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="logo-mark"><span>Arcanum VMMS</span></div>
+      <h1>Política de Privacidad</h1>
+      <p class="subtitle">Última actualización: Mayo 2026</p>
+    </header>
+
+    <div class="section">
+      <div class="section-number">01</div>
+      <h2>Introducción</h2>
+      <p>Arcanum VMMS opera sistemas de atención al cliente automatizados mediante chatbots de inteligencia artificial en plataformas de mensajería como WhatsApp. Esta política describe cómo recopilamos, usamos y protegemos la información personal de los usuarios que interactúan con nuestros servicios.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-number">02</div>
+      <h2>Información que recopilamos</h2>
+      <p>Al interactuar con nuestros chatbots, podemos recopilar la siguiente información:</p>
+      <ul>
+        <li>Número de teléfono y nombre proporcionado voluntariamente</li>
+        <li>Contenido de los mensajes enviados al chatbot</li>
+        <li>Fecha, hora y número de personas para reservaciones</li>
+        <li>Tipo de evento o servicio solicitado</li>
+        <li>Canal de comunicación utilizado (WhatsApp, etc.)</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-number">03</div>
+      <h2>Uso de la información</h2>
+      <p>La información recopilada se utiliza exclusivamente para:</p>
+      <ul>
+        <li>Gestionar reservaciones y solicitudes de servicio</li>
+        <li>Brindar atención al cliente y responder consultas</li>
+        <li>Enviar confirmaciones y recordatorios de reservaciones</li>
+        <li>Mejorar la calidad del servicio automatizado</li>
+        <li>Escalar conversaciones a personal humano cuando sea necesario</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-number">04</div>
+      <h2>Compartición de datos</h2>
+      <p>No vendemos, alquilamos ni compartimos su información personal con terceros con fines comerciales. Los datos pueden ser procesados por proveedores de tecnología necesarios para operar el servicio, incluyendo plataformas de mensajería (Meta/WhatsApp), servicios de inteligencia artificial (OpenAI) y herramientas de automatización (Make.com), todos bajo estrictas políticas de confidencialidad.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-number">05</div>
+      <h2>Retención de datos</h2>
+      <p>Los datos de conversación se conservan durante el tiempo necesario para prestar el servicio y cumplir con obligaciones legales aplicables. El historial de conversaciones se limita automáticamente para proteger su privacidad. Puede solicitar la eliminación de sus datos en cualquier momento.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-number">06</div>
+      <h2>Sus derechos</h2>
+      <p>Usted tiene derecho a:</p>
+      <ul>
+        <li>Acceder a la información personal que tenemos sobre usted</li>
+        <li>Solicitar la corrección de datos incorrectos</li>
+        <li>Solicitar la eliminación de sus datos personales</li>
+        <li>Retirar su consentimiento en cualquier momento</li>
+        <li>Presentar una queja ante la autoridad competente</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-number">07</div>
+      <h2>Contacto</h2>
+      <p>Para ejercer sus derechos o resolver cualquier duda sobre esta política, puede contactarnos:</p>
+      <div class="contact-box">
+        <p><strong>Empresa:</strong> Arcanum VMMS</p>
+        <p><strong>WhatsApp:</strong> +52 1 55 3981 6829</p>
+        <p><strong>País:</strong> México</p>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2026 Arcanum VMMS. Todos los derechos reservados.</p>
+      <p style="margin-top:8px;">Esta política puede actualizarse periódicamente. La fecha de última actualización se indica en la parte superior.</p>
+    </footer>
+
+  </div>
+</body>
+</html>
